@@ -5,10 +5,10 @@
 | Run # | Description | Params | Steps | Dev BPB | Δ BPB |
 | :---: | :--- | :---: | :---: | :---: | :---: |
 | **0** | Baseline (Byte Tokenizer vocab 256, standard GPT) | 1,339,840 | 2,000 | **2.3718** | Baseline |
-| **1** | BPE Tokenizer (vocab 1024, untied GPT, constant LR 3e-4) | 1,585,600 | 2,000 | **3.5803** | +1.2085 ❌ |
-| **2** | BPE Tokenizer + Weight Tying + Cosine LR + AdamW | 1,772,280 | 2,000 | **3.5057** | -0.0746 📉 |
-| **3** | Byte-Level GPT + Weight Tying + Block 256 + Cosine LR | 1,954,904 | 2,000 | **2.0720** | -0.2998 📉 |
-| **4** | **Llama-3 Architecture (RoPE + SwiGLU + RMSNorm + 1.98M Params)** | **1,982,600** | **2,000** | **1.8657** | **-0.5061** 🏆 |
+| **1** | BPE Tokenizer (vocab 1024, untied GPT, constant LR 3e-4) | 1,585,600 | 2,000 | **3.5803** | +1.2085  |
+| **2** | BPE Tokenizer + Weight Tying + Cosine LR + AdamW | 1,772,280 | 2,000 | **3.5057** | -0.0746  |
+| **3** | Byte-Level GPT + Weight Tying + Block 256 + Cosine LR | 1,954,904 | 2,000 | **2.0720** | -0.2998  |
+| **4** | **Llama-3 Architecture (RoPE + SwiGLU + RMSNorm + 1.98M Params)** | **1,982,600** | **2,000** | **1.8657** | **-0.5061** |
 
 ---
 
